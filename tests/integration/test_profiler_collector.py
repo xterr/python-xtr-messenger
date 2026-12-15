@@ -49,7 +49,7 @@ async def test_the_collector_joins_the_profiler_when_profiling_is_on() -> None:
         bus = await booted.container.get(MessageBusInterface)
 
     assert profiler.has("messenger")
-    assert templates.template_of("messenger") == "@xtr_messenger/collector/messenger.html.j2"
+    assert templates.template_of("messenger") == "@messenger/collector/messenger.html.j2"
     assert isinstance(bus, TraceableMessageBus)
 
 

@@ -21,7 +21,7 @@ if TYPE_CHECKING:
 __all__ = ["register_profiler", "traceable_message_bus"]
 
 _NAME: Final = "messenger"
-_TEMPLATE: Final = "@xtr_messenger/collector/messenger.html.j2"
+_TEMPLATE: Final = "@messenger/collector/messenger.html.j2"
 _PRIORITY: Final = 240
 
 
